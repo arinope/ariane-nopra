@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>Mom's Home</title>
+	</head>
+	<body>
+	<link href="positioning.css" rel="stylesheet" type="text/css">
+	
+
+
+<!--HEADER-->
+<!--NAV-->
+
+<header>
+<nav>
+
+<div class="nav">
+
+	<input type="text" placeholder="Search" class="text-box">
+
+	<a href="index.html">
+	<img src="images/header/logo.png" alt="cartoon portrait of mom's home" width="80"></a>
+	
+
+	<h1>Mom's Home</h1>
+		<ul>
+			<li><a href="index.html">Home Page</a></li>
+			<li><a href="album.html">Just Peachy</a></li>
+			<li><a href="merch.html">Store</a></li>
+		</ul>
+
+</div>
+</nav>
+</header>
+
+
+<!--MAIN-->
+<main>
+
+<div class="banner-merch">
+	<h2>New Arrivals: Just Peachy Collection</h2>
+</div>
+
+<div class="merch-container">
+
+<figure class="grid-item">
+    <img src="images/merch/hat.jpg" alt="a peach cap with a cartoon version of mom's home, sitting in a shopping cart" width="460">
+    <p>Cap</p>
+    <p>$21</p>
+<button class="btn-add-to-cart">add to cart</button>
+ </figure>
+
+ <figure class="grid-item">
+    <img src="images/merch/top-merch.jpg" alt="a hoodie and t-shirt with cartoon drawing of Mom's Home sitting in a shopping cart" width="489">
+    <p>Hoodie & T-Shirt pack</p>
+    <p>$55</p>
+
+<button class="btn-add-to-cart">add to cart</button>
+ </figure>
+
+ <figure class="grid-item">
+    <img src="images/merch/record.jpg" alt="the vinyl record of Just Peachy. It featuresa cartoon drawing of Mom's Home sitting in a shopping cart" width="464">
+    <p>Just Peachy Vinyl</p>
+	<p>$39</p>
+<button class="btn-add-to-cart">add to cart</button>
+ </figure>
+
+<figure class="grid-item">
+    <img src="images/merch/mug.jpg" alt="a black and white mug with cartoon drawing of Mom's Home sitting in a shopping cart" width="460">
+    <p>Mug</p>
+	<p>$25</p>
+<button class="btn-add-to-cart">add to cart</button>
+ </figure>
+
+ <figure class="grid-item">
+    <img src="images/merch/totebag.jpg" alt="a beige tote bag with cartoon drawing of Mom's Home sitting in a shopping cart" width="486">
+    <p>Tote Bag</p>
+	<p>$17</p>
+<button class="btn-add-to-cart">add to cart</button>
+ </figure>
+
+ <figure class="grid-item">
+    <img src="images/merch/croptop.jpg" alt="a cropped color blocked shirt with a pink collar, blue sleeves and yellow chest. It has a small cartoon drawing of Mom's Home sitting in a shopping cart" width="460">
+    <p>Crop Top</p>
+	<p>$26</p>
+<button class="btn-add-to-cart">add to cart</button>
+ </figure>
+
+
+</div>
+
+<input type="checkbox" id="reveal-toggle" class="toggle-checkbox">
+<label for="reveal-toggle" class="toggle-btn">Click here to order now</label>
+
+
+<!--FORM-->
+
+<form class="order-form" method="post" action="index.html">
+
+    <h2>Order Form</h2>
+    <h3>Fill out the form below to order exclusive merch from Mom's Home</h3>
+
+    <label for="customer-name">Your Name</label>
+    <input type="text" id="customer-name" name="customer-name" placeholder="Full name">
+
+    <label for="customer-email">Your Email</label>
+    <input type="email" id="customer-email" name="customer-email" placeholder="john@company.com">
+
+    <label for="customer-address">Shipping Address</label>
+    <input type="text" id="customer-address" name="customer-address" placeholder="Address line 1">
+    <input type="text" name="address-line-2" placeholder="Address line 2">
+
+    <div class="form-row">
+        <input type="text" name="city" placeholder="City" aria-label="City">
+        <input type="text" name="Province/State" placeholder="Province/State" aria-label="Province/State">
+    </div>
+
+    <div class="form-row">
+        <input type="text" name="postal-code" placeholder="Postal / Zip Code" aria-label="Postal or Zip Code">
+        <select name="country" aria-label="Country">
+            <option>Canada</option>
+            <option>United States</option>
+            <option>China</option>
+            <option>United Kingdom</option>
+        </select>
+    </div>
+
+    <h2>Payment Details</h2>
+
+    <label for="cardholder">Cardholder Name</label>
+    <input type="text" id="cardholder" name="cardholder" placeholder="Name on card">
+
+    <label for="card-number">Credit Card Number</label>
+    <input type="text" id="card-number" name="card-number" placeholder="Card number">
+
+    <div class="form-row">
+        <div class="payment-field">
+            <label for="expiry">Expiration Date</label>
+            <input type="text" id="expiry" name="expiry" placeholder="MM/YY">
+        </div>
+        <div class="payment-field">
+            <label for="security-code">Security Code</label>
+            <input type="text" id="security-code" name="security-code" placeholder="CVV">
+        </div>
+    </div>
+
+    <h2>Coupon Code</h2>
+    <div class="form-row coupon-row">
+        <input type="text" name="coupon" placeholder="Enter coupon code" aria-label="Coupon code">
+        <button type="button">Apply</button>
+    </div>
+
+    <h3>How would you like your item shipped?</h3>
+    <label class="choice-label"><input type="radio" name="shipper" value="xpresspost"> Xpresspost (24hrs) $20</label>
+    <label class="choice-label"><input type="radio" name="shipper" value="priority"> Priority (2-7 days) $8</label>
+    <label class="choice-label"><input type="radio" name="shipper" value="regular"> Regular Parcel (7-16 days) Free</label>
+
+    <label class="choice-label highlight">Join Our Mailing List <input type="checkbox" name="mailing"></label>
+
+    <p><input class="order-button" type="submit" value="Order"></p>
+
+</form>
+ </main>
+
+<footer>
+	<a href="https://www.instagram.com/moms_home__/?hl=en" target="_blank">
+	<img src="images/footer/instagram-icon.png" alt="instagram icon coloured blue">
+	</a>
+
+	<a href="https://www.youtube.com/channel/UClelqfVGB_CLfKAbMHO84jg" target="_blank">
+	<img src="images/footer/youtube-icon.png" alt="tik tok icon coloured blue">
+	</a>
+
+	<a href="https://open.spotify.com/artist/4r0u04NTCGEvE8iwSvC0wG" target="_blank">
+	<img src="images/footer/spotify-icon.png" alt="spotify icon coloured blue">
+	</a>
+
+
+	<p>© 2026 Mom’s Home / AstroGoblin Records. All Rights Reserved</p>
+</footer>
+
+
+
+</body>
+</html>
